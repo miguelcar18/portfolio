@@ -24,10 +24,9 @@
     <meta name="twitter:image:alt" content="Logo de Miguel Carmona" />
 
     <!-- Datos estructurados para buscadores y sistemas que interpretan contenido web. -->
-    {{--
+
     <script type="application/ld+json">
         {
-            "@context": "https://schema.org",
             "@graph": [
                 {
                     "@type": "ProfilePage",
@@ -136,7 +135,7 @@
             ]
         }
     </script>
-    --}}
+
     <script>
         (() => {
             const savedTheme = localStorage.getItem("theme");

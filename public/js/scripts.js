@@ -4,98 +4,21 @@
 
 const projects = [
     {
-        title: "Proyecto Ejemplo 1",
-        description: "Aplicación e integración orientada a la gestión de productos, pedidos y comunicación entre diferentes sistemas.",
-        tags: ["PHP", "Laravel", "MySQL", "API"],
+        title: {
+            es: "Migración a Laravel 11 y app móvil en imbhu.com",
+            en: "Laravel 4 to 11 Migration & Mobile App for imbhu.com"
+        },
+        description: {
+            es: "Migré la plataforma web desde Laravel 4 (PHP 5.6) hasta Laravel 11 (PHP 8.4), refactorizando rutas, controladores, consultas y dependencias obsoletas. Además, rediseñé la interfaz para móviles del home y las categorías. También se generó su aplicación Android (APK) mediante TWA.",
+            en: "I migrated the web platform from Laravel 4 (PHP 5.6) to Laravel 11 (PHP 8.4), refactoring outdated routes, controllers, queries, and dependencies. Additionally, I redesigned the mobile interface for the home page and categories. Its Android application (APK) was also generated using TWA."
+        },
+        images: [
+            "/images/projects/imbhu/home-desktop.png",
+            "/images/projects/imbhu/home-mobile.jpg",
+            "/images/projects/imbhu/categories-mobile.jpg"
+        ],
+        tags: ["PHP", "Laravel", "MySQL", "PWA/APK"],
         categories: ["php", "laravel", "database", "api"],
-        code: "#",
-        preview: "#"
-    },
-    {
-        title: "Integración proyecto ejemplo 2",
-        description: "Integración de productos y datos de Magento con una plataforma externa, incluyendo reglas de sincronización y procesos automatizados.",
-        tags: ["PHP", "Laravel", "Magento", "API"],
-        categories: ["php", "laravel", "api"],
-        code: "#",
-        preview: "#"
-    },
-    {
-        title: "Sistema de soporte interno",
-        description: "Aplicación web para gestionar información, procesos internos y operaciones relacionadas con clientes y sistemas.",
-        tags: ["PHP", "Laravel", "MySQL"],
-        categories: ["php", "laravel", "database"],
-        code: "#",
-        preview: "#"
-    },
-    {
-        title: "Integración de APIs",
-        description: "Middleware desarrollado para obtener información desde diferentes servicios y centralizarla en una aplicación Laravel.",
-        tags: ["PHP", "Laravel", "Guzzle", "API"],
-        categories: ["php", "laravel", "api"],
-        code: "#",
-        preview: "#"
-    },
-    {
-        title: "Entorno Laravel",
-        description: "Configuración y mantenimiento de entornos de desarrollo utilizando Docker, Laravel y diferentes servicios auxiliares.",
-        tags: ["Laravel", "Docker", "Linux"],
-        categories: ["laravel", "docker"],
-        code: "#",
-        preview: "#"
-    },
-    {
-        title: "Gestión de datos",
-        description: "Procesamiento, actualización y sincronización de grandes cantidades de registros utilizando Laravel y bases de datos SQL.",
-        tags: ["Laravel", "MySQL", "SQL"],
-        categories: ["laravel", "database"],
-        code: "#",
-        preview: "#"
-    },
-    {
-        title: "Dashboard de APIs",
-        description: "Interfaz para visualizar información obtenida desde diferentes servicios y APIs externas.",
-        tags: ["PHP", "Laravel", "JavaScript", "API"],
-        categories: ["php", "laravel", "javascript", "api"],
-        code: "#",
-        preview: "#"
-    },
-    {
-        title: "Panel administrativo",
-        description: "Panel web para administrar información y procesos internos mediante una aplicación basada en Laravel.",
-        tags: ["PHP", "Laravel", "JavaScript"],
-        categories: ["php", "laravel", "javascript"],
-        code: "#",
-        preview: "#"
-    },
-    {
-        title: "Development Stack",
-        description: "Entorno de desarrollo basado en Linux y Docker para trabajar con aplicaciones PHP y servicios relacionados.",
-        tags: ["Docker", "Linux", "PHP"],
-        categories: ["docker", "php"],
-        code: "#",
-        preview: "#"
-    },
-    {
-        title: "Sincronización de productos",
-        description: "Proceso automatizado para sincronizar productos y atributos entre aplicaciones y plataformas externas.",
-        tags: ["PHP", "Laravel", "MySQL", "API"],
-        categories: ["php", "laravel", "database", "api"],
-        code: "#",
-        preview: "#"
-    },
-    {
-        title: "Procesamiento de pedidos",
-        description: "Sistema para procesar información de pedidos y comunicar cambios entre diferentes plataformas.",
-        tags: ["PHP", "Laravel", "API"],
-        categories: ["php", "laravel", "api"],
-        code: "#",
-        preview: "#"
-    },
-    {
-        title: "Herramientas internas",
-        description: "Conjunto de herramientas desarrolladas para facilitar tareas administrativas y operaciones internas.",
-        tags: ["PHP", "Laravel", "JavaScript"],
-        categories: ["php", "laravel", "javascript"],
         code: "#",
         preview: "#"
     }
@@ -119,7 +42,7 @@ const translations = {
         "hero.descriptionLead": "Ingeniero en Sistemas especializado en desarrollo web",
         "hero.descriptionBody": ", enfocado en construir, mantener y mejorar aplicaciones,",
         "hero.descriptionHighlight": "APIs e integraciones con bases de datos y servicios externos.",
-        "hero.projectsButton": "Ver mis proyectos",
+        "hero.projectsButton": "Ver proyectos realizados",
         "hero.contactButton": "Contáctame",
         "hero.downloadCv": "Descargar CV",
         "hero.projectsTitle": "Ir a la sección de proyectos",
@@ -132,7 +55,7 @@ const translations = {
         "contact.emailToTitle": "Enviar un correo electrónico a Miguel Carmona",
 
         "footer.homeTitle": "Volver al inicio",
-        "footer.projectsTitle": "Ver proyectos",
+        "footer.projectsTitle": "Ver proyectos realizados",
         "footer.contactTitle": "Ver contacto",
         "footer.scrollTopTitle": "Volver arriba",
 
@@ -186,6 +109,10 @@ const translations = {
         "projects.codeUnavailable": "Código del proyecto no disponible",
         "projects.previewTitle": "Ver vista previa del proyecto",
         "projects.previewUnavailable": "Vista previa del proyecto no disponible",
+        "projects.prevImage": "Imagen anterior",
+        "projects.nextImage": "Siguiente imagen",
+        "projects.openModal": "Ampliar imagen",
+        "projects.closeModal": "Cerrar vista ampliada",
 
         "usefulSites.kicker": "Sitios útiles",
         "usefulSites.photopea": "Editor de imágenes en línea, útil para realizar ediciones rápidas sin instalar software.",
@@ -317,6 +244,10 @@ const translations = {
         "projects.codeUnavailable": "Project code unavailable",
         "projects.previewTitle": "View project preview",
         "projects.previewUnavailable": "Project preview unavailable",
+        "projects.prevImage": "Previous image",
+        "projects.nextImage": "Next image",
+        "projects.openModal": "Expand image",
+        "projects.closeModal": "Close enlarged view",
 
         "usefulSites.kicker": "Useful sites",
         "usefulSites.photopea": "Online image editor, useful for quick edits without installing software.",
@@ -404,6 +335,45 @@ function getLanguageFromUrl() {
 
 let currentLanguage = getLanguageFromUrl();
 
+function getLocalizedText(field) {
+    if (!field) return "";
+    if (typeof field === "string") return field;
+    return field[currentLanguage] || field.es || field.en || "";
+}
+
+function getCurrentSectionId() {
+    if (window.scrollY < 100) return "";
+
+    const pageSections = Array.from(document.querySelectorAll("main section[id]"));
+    if (pageSections.length === 0) return "";
+
+    const isAtBottom =
+        window.innerHeight + Math.ceil(window.scrollY) >=
+        document.documentElement.scrollHeight - 24;
+
+    if (isAtBottom) {
+        return pageSections[pageSections.length - 1].id;
+    }
+
+    const offset = 160;
+    let activeId = "";
+
+    for (const section of pageSections) {
+        const rect = section.getBoundingClientRect();
+        if (rect.top <= offset) {
+            activeId = section.id;
+        } else {
+            break;
+        }
+    }
+
+    if (activeId === "hero" || activeId === "inicio") {
+        return "";
+    }
+
+    return activeId;
+}
+
 function applyTranslations() {
     const dictionary = translations[currentLanguage];
 
@@ -451,8 +421,140 @@ function applyTranslations() {
 
 languageToggle.addEventListener("click", () => {
     const newLanguage = currentLanguage === "es" ? "en" : "es";
-    window.location.href = `/${newLanguage}`;
+    const sectionId = getCurrentSectionId();
+    const hash = sectionId ? `#${sectionId}` : "";
+
+    window.location.href = `/${newLanguage}${hash}`;
 });
+
+
+/* =========================================================
+    IMAGE MODAL (LIGHTBOX)
+========================================================= */
+
+let modalState = {
+    images: [],
+    index: 0,
+    title: ""
+};
+
+function ensureImageModal() {
+    let modal = document.getElementById("imageModal");
+    if (modal) return modal;
+
+    const dictionary = translations[currentLanguage];
+
+    modal = document.createElement("div");
+    modal.id = "imageModal";
+    modal.className = "image-modal";
+    modal.setAttribute("role", "dialog");
+    modal.setAttribute("aria-modal", "true");
+    modal.setAttribute("aria-hidden", "true");
+
+    modal.innerHTML = `
+        <div class="image-modal-backdrop"></div>
+        <div class="image-modal-dialog">
+            <button type="button" class="image-modal-close" aria-label="${dictionary["projects.closeModal"]}" title="${dictionary["projects.closeModal"]}">&times;</button>
+            <div class="image-modal-stage">
+                <button type="button" class="image-modal-nav prev" aria-label="${dictionary["projects.prevImage"]}">&#10094;</button>
+                <img src="" alt="" class="image-modal-img">
+                <button type="button" class="image-modal-nav next" aria-label="${dictionary["projects.nextImage"]}">&#10095;</button>
+            </div>
+            <div class="image-modal-caption">
+                <span class="image-modal-title"></span>
+                <span class="image-modal-counter"></span>
+            </div>
+        </div>
+    `;
+
+    document.body.appendChild(modal);
+
+    const backdrop = modal.querySelector(".image-modal-backdrop");
+    const closeBtn = modal.querySelector(".image-modal-close");
+    const prevBtn = modal.querySelector(".image-modal-nav.prev");
+    const nextBtn = modal.querySelector(".image-modal-nav.next");
+
+    backdrop.addEventListener("click", closeImageModal);
+    closeBtn.addEventListener("click", closeImageModal);
+    prevBtn.addEventListener("click", () => stepImageModal(-1));
+    nextBtn.addEventListener("click", () => stepImageModal(1));
+
+    document.addEventListener("keydown", (event) => {
+        if (!modal.classList.contains("open")) return;
+
+        if (event.key === "Escape") {
+            closeImageModal();
+        } else if (event.key === "ArrowLeft" && modalState.images.length > 1) {
+            stepImageModal(-1);
+        } else if (event.key === "ArrowRight" && modalState.images.length > 1) {
+            stepImageModal(1);
+        }
+    });
+
+    return modal;
+}
+
+function renderImageModalContent() {
+    const modal = ensureImageModal();
+    const dictionary = translations[currentLanguage];
+    const img = modal.querySelector(".image-modal-img");
+    const titleEl = modal.querySelector(".image-modal-title");
+    const counterEl = modal.querySelector(".image-modal-counter");
+    const prevBtn = modal.querySelector(".image-modal-nav.prev");
+    const nextBtn = modal.querySelector(".image-modal-nav.next");
+    const closeBtn = modal.querySelector(".image-modal-close");
+
+    const total = modalState.images.length;
+    const hasMultiple = total > 1;
+
+    img.src = modalState.images[modalState.index];
+    img.alt = modalState.title;
+    titleEl.textContent = modalState.title;
+    counterEl.textContent = hasMultiple ? `${modalState.index + 1} / ${total}` : "";
+    counterEl.style.display = hasMultiple ? "inline-block" : "none";
+
+    prevBtn.style.display = hasMultiple ? "grid" : "none";
+    nextBtn.style.display = hasMultiple ? "grid" : "none";
+
+    closeBtn.setAttribute("aria-label", dictionary["projects.closeModal"]);
+    closeBtn.title = dictionary["projects.closeModal"];
+    prevBtn.setAttribute("aria-label", dictionary["projects.prevImage"]);
+    nextBtn.setAttribute("aria-label", dictionary["projects.nextImage"]);
+}
+
+function openImageModal(images, startIndex = 0, title = "") {
+    if (!Array.isArray(images) || images.length === 0) return;
+
+    modalState = {
+        images,
+        index: startIndex,
+        title
+    };
+
+    const modal = ensureImageModal();
+    renderImageModalContent();
+
+    modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+}
+
+function closeImageModal() {
+    const modal = document.getElementById("imageModal");
+    if (!modal) return;
+
+    modal.classList.remove("open");
+    modal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+}
+
+function stepImageModal(delta) {
+    const total = modalState.images.length;
+    if (total <= 1) return;
+
+    modalState.index = (modalState.index + delta + total) % total;
+    renderImageModalContent();
+}
 
 
 /* =========================================================
@@ -463,7 +565,7 @@ const projectsList = document.getElementById("projectsList");
 const loadMoreButton = document.getElementById("loadMore");
 const resetProjectsButton = document.getElementById("resetProjects");
 let activeFilter = "all";
-let visibleCount = 2;
+let visibleCount = 4;
 
 function getFilteredProjects() {
     if (activeFilter === "all") {
@@ -500,8 +602,11 @@ function projectPreview() {
     `;
 }
 
-function renderProjects() {
+function hasValidLink(url) {
+    return Boolean(url && url.trim() !== "" && url.trim() !== "#");
+}
 
+function renderProjects() {
     const dictionary = translations[currentLanguage];
     const filtered = getFilteredProjects();
     const visible = filtered.slice(0, visibleCount);
@@ -511,69 +616,106 @@ function renderProjects() {
     visible.forEach((project) => {
         const article = document.createElement("article");
         article.className = "project-card";
+
+        const title = getLocalizedText(project.title);
+        const description = getLocalizedText(project.description);
+
+        const images = Array.isArray(project.images) ? project.images.filter(Boolean) : [];
+        const hasImages = images.length > 0;
+        const hasMultipleImages = images.length > 1;
+
+        const hasCode = hasValidLink(project.code);
+        const hasPreview = hasValidLink(project.preview);
+        const hasFooter = hasCode || hasPreview;
+
         article.innerHTML = `
-            <div class="project-image" role="img" aria-label="${dictionary["projects.visualPreview"]} ${project.title}" title="${dictionary["projects.visualPreview"]} ${project.title}">
-                <div class="project-image-placeholder" aria-hidden="true">
-                    ${projectPreview()}
-                </div>
+            <div class="project-image" role="img" aria-label="${dictionary["projects.visualPreview"]} ${title}" title="${dictionary["projects.visualPreview"]} ${title}">
+                ${hasImages ? `
+                    <img src="${images[0]}" alt="${title}" class="project-img" loading="lazy">
+                    <button type="button" class="project-zoom-btn" aria-label="${dictionary["projects.openModal"]}" title="${dictionary["projects.openModal"]}">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.3-4.3"></path>
+                            <line x1="11" y1="8" x2="11" y2="14"></line>
+                            <line x1="8" y1="11" x2="14" y2="11"></line>
+                        </svg>
+                    </button>
+                    ${hasMultipleImages ? `
+                        <button type="button" class="project-carousel-btn prev" aria-label="${dictionary["projects.prevImage"]}">&#10094;</button>
+                        <button type="button" class="project-carousel-btn next" aria-label="${dictionary["projects.nextImage"]}">&#10095;</button>
+                        <span class="project-carousel-counter">1 / ${images.length}</span>
+                    ` : ""}
+                ` : `
+                    <div class="project-image-placeholder" aria-hidden="true">
+                        ${projectPreview()}
+                    </div>
+                `}
             </div>
             <div class="project-content">
-                <h3 class="project-title">${project.title}</h3>
-                <p class="project-description">${project.description}</p>
+                <h3 class="project-title">${title}</h3>
+                <p class="project-description">${description}</p>
                 <div class="project-tags">
                     ${project.tags.map((tag) => `<span class="project-tag">${tag}</span>`).join("")}
                 </div>
-                <div class="project-footer">
-                ${project.code && project.code !== "#" ? `
-                    <a href="${project.code}" target="_blank" rel="noopener" class="project-link" title="${dictionary["projects.codeTitle"]}">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-                            <path d="m8 9-3 3 3 3"></path>
-                            <path d="m16 9 3 3-3 3"></path>
-                            <path d="m14 5-4 14"></path>
-                        </svg>
-                        ${dictionary["projects.code"]}
-                    </a>
-                ` : `
-                    <a href="#" class="project-link" title="${dictionary["projects.codeUnavailable"]}" aria-disabled="true" onclick="return false;">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-                            <path d="m8 9-3 3 3 3"></path>
-                            <path d="m16 9 3 3-3 3"></path>
-                            <path d="m14 5-4 14"></path>
-                        </svg>
-                        ${dictionary["projects.code"]}
-                    </a>
-                `
-                }
+                ${hasFooter ? `
+                    <div class="project-footer">
+                    ${hasCode ? `
+                        <a href="${project.code}" target="_blank" rel="noopener" class="project-link" title="${dictionary["projects.codeTitle"]}">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                                <path d="m8 9-3 3 3 3"></path>
+                                <path d="m16 9 3 3-3 3"></path>
+                                <path d="m14 5-4 14"></path>
+                            </svg>
+                            ${dictionary["projects.code"]}
+                        </a>
+                    ` : ""}
 
-                ${project.preview && project.preview !== "#" ? `
-                    <a href="${project.preview}" target="_blank" rel="noopener" class="project-link primary" title="${dictionary["projects.previewTitle"]}">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-                            <path d="M14 3h7v7"></path>
-                            <path d="M10 14 21 3"></path>
-                            <path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"></path>
-                        </svg>
-                        ${dictionary["projects.preview"]}
-                    </a>
-                ` : `
-                    <a href="#" class="project-link primary" title="${dictionary["projects.previewUnavailable"]}" aria-disabled="true" onclick="return false;" >
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-                            <path d="M14 3h7v7"></path>
-                            <path d="M10 14 21 3"></path>
-                            <path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"></path>
-                        </svg>
-                        ${dictionary["projects.preview"]}
-                    </a>
-                `
-                }
-                </div>
+                    ${hasPreview ? `
+                        <a href="${project.preview}" target="_blank" rel="noopener" class="project-link primary" title="${dictionary["projects.previewTitle"]}">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                                <path d="M14 3h7v7"></path>
+                                <path d="M10 14 21 3"></path>
+                                <path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"></path>
+                            </svg>
+                            ${dictionary["projects.preview"]}
+                        </a>
+                    ` : ""}
+                    </div>
+                ` : ""}
             </div>
         `;
+
+        if (hasImages) {
+            let currentIndex = 0;
+            const zoomBtn = article.querySelector(".project-zoom-btn");
+            const imgElement = article.querySelector(".project-img");
+
+            zoomBtn.addEventListener("click", () => {
+                openImageModal(images, currentIndex, title);
+            });
+
+            if (hasMultipleImages) {
+                const counterElement = article.querySelector(".project-carousel-counter");
+                const prevBtn = article.querySelector(".project-carousel-btn.prev");
+                const nextBtn = article.querySelector(".project-carousel-btn.next");
+
+                const updateSlide = (newIndex) => {
+                    currentIndex = (newIndex + images.length) % images.length;
+                    imgElement.src = images[currentIndex];
+                    counterElement.textContent = `${currentIndex + 1} / ${images.length}`;
+                };
+
+                prevBtn.addEventListener("click", () => updateSlide(currentIndex - 1));
+                nextBtn.addEventListener("click", () => updateSlide(currentIndex + 1));
+            }
+        }
 
         projectsList.appendChild(article);
     });
 
     const remaining = filtered.length - visibleCount;
 
+    /*
     if (remaining > 0) {
         loadMoreButton.style.display = "inline-flex";
     } else {
@@ -585,6 +727,7 @@ function renderProjects() {
     } else {
         resetProjectsButton.style.display = "inline-flex";
     }
+    */
 }
 
 /*
@@ -595,7 +738,7 @@ loadMoreButton.addEventListener("click", () => {
 
 resetProjectsButton.addEventListener("click", () => {
     activeFilter = "all";
-    visibleCount = 2;
+    visibleCount = 4;
     document.querySelectorAll(".filter-button").forEach((button) =>
         button.classList.toggle("active", button.dataset.filter === "all")
     );
@@ -607,13 +750,13 @@ resetProjectsButton.addEventListener("click", () => {
 document.querySelectorAll(".filter-button").forEach((button) => {
     button.addEventListener("click", () => {
         activeFilter = button.dataset.filter;
-        visibleCount = 2;
+        visibleCount = 4;
 
         document.querySelectorAll(".filter-button").forEach((item) =>
             item.classList.toggle("active", item === button)
         );
 
-        //renderProjects();
+        renderProjects();
     });
 });
 
@@ -761,9 +904,31 @@ navLinks.forEach((link) => {
     INITIALIZATION
 ========================================================= */
 
+function scrollToInitialHash() {
+    const { hash } = window.location;
+    if (!hash) return;
+
+    const target = document.querySelector(hash);
+    if (!target) return;
+
+    target.scrollIntoView({ behavior: "auto" });
+
+    const sectionId = hash.slice(1);
+    navLinks.forEach((link) => {
+        const isActive = link.dataset.section === sectionId;
+        link.classList.toggle("active", isActive);
+        if (isActive) {
+            link.setAttribute("aria-current", "page");
+        } else {
+            link.removeAttribute("aria-current");
+        }
+    });
+}
+
 document.getElementById("year").textContent = new Date().getFullYear();
 
 applyTranslations();
-//renderProjects();
+renderProjects();
+scrollToInitialHash();
 updateTheme();
 updateScrollButton();

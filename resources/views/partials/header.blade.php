@@ -12,7 +12,7 @@
             <div class="nav-links">
                 <a href="#technologies" data-i18n-title="nav.technologiesTitle" title="Ver stack técnico" data-section="technologies" data-i18n="nav.technologies">Stack técnico</a>
                 <a href="#experience" data-i18n-title="nav.experienceTitle" title="Ver experiencia" data-section="experience" data-i18n="nav.experience">Experiencia</a>
-                {{-- <a href="#projects" data-i18n-title="nav.projectsTitle" title="Ver proyectos" data-section="projects" data-i18n="nav.projects">Proyectos</a> --}}
+                <a href="#projects" data-i18n-title="nav.projectsTitle" title="Ver proyectos" data-section="projects" data-i18n="nav.projects">Proyectos</a>
                 <a href="#useful-sites" data-i18n-title="nav.usefulSitesTitle" title="Ver sitios útiles" data-section="useful-sites" data-i18n="nav.usefulSites">Sitios útiles</a>
                 <a href="mailto:miguelcar18@gmail.com" data-i18n-title="nav.contactTitle" title="Contactar" data-section="contact" data-i18n="nav.contact" target="_blank">Contacto</a>
             </div>
